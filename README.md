@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** It has been merged into [krizad/krizad-templates](https://github.com/krizad/krizad-templates) (`templates/nextjs`). Please use the new repository for updates and issues.
+
 # Next.js 16 Template (App Router)
 
 ![CI](https://github.com/<owner>/next-template/actions/workflows/ci.yml/badge.svg)
